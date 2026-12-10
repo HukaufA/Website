@@ -2,14 +2,15 @@
 
 > Hukauf Consulting ist ein IT-Beratungsunternehmen (Einzelunternehmen) von Andre Hukauf mit Sitz in Vorra im Nürnberger Land (Mittelfranken, Bayern). Angeboten werden Prozessberatung, Lösungsarchitektur, Beratung und Umsetzung von IT-Infrastruktur sowie Softwareentwicklung in C# und Python für mittelständische Unternehmen – vor Ort in Vorra, Nürnberg, Hersbruck, Lauf an der Pegnitz und ganz Mittelfranken sowie remote deutschlandweit. Arbeitssprachen: Deutsch und Englisch.
 
-Beratung und Umsetzung aus einer Hand: Anforderungen werden gemeinsam mit den Fachabteilungen erarbeitet, die Lösung anschließend selbst umgesetzt. Herstellerneutral.
+Beratung und Umsetzung aus einer Hand: Anforderungen werden gemeinsam mit den Fachabteilungen erarbeitet, die Lösung anschließend selbst umgesetzt. Herstellerneutral, auch bei der Wahl des Cloud-Anbieters; größte Praxiserfahrung mit Microsoft Azure.
 
 ## Leistungen
 
 - [Prozessberatung](https://www.hukauf.de/leistungen/prozessberatung.html): Analyse bestehender Abläufe, Medienbrüche und Engpässe erkennen, Soll-Prozesse und Anforderungen definieren, Digitalisierung dort, wo sie sich lohnt.
 - [Lösungsarchitektur](https://www.hukauf.de/leistungen/loesungsarchitektur.html): Systemlandschaft und Schnittstellen, Technologie- und Produktauswahl, Entscheidungsgrundlagen für die Geschäftsführung.
-- [IT-Infrastruktur – Beratung & Umsetzung](https://www.hukauf.de/leistungen/infrastruktur.html): Cloud (Microsoft Azure) und On-Premises, Container und Kubernetes, Migration bestehender Systeme, Betrieb und Monitoring.
-- [Azure-Beratung Nürnberg](https://www.hukauf.de/leistungen/azure-beratung.html): Cloud-Bewertung, Azure Landing Zone, Migration von VMs, SQL Server, MySQL und Webanwendungen, Modernisierung, Kostenoptimierung, Sicherheit und Betrieb in Microsoft Azure.
+- [IT-Infrastruktur – Beratung & Umsetzung](https://www.hukauf.de/leistungen/infrastruktur.html): Cloud (Azure, AWS, Google Cloud, europäische Anbieter) und On-Premises, Container und Kubernetes, Migration bestehender Systeme, Betrieb und Monitoring.
+- [Cloud-Beratung (herstellerneutral)](https://www.hukauf.de/leistungen/cloud-beratung.html): Anbieterauswahl zwischen Microsoft Azure, AWS, Google Cloud und europäischen Anbietern (z. B. STACKIT, IONOS Cloud, Open Telekom Cloud), Migration, hybride Szenarien, Vermeidung von Abhängigkeiten.
+- [Azure-Beratung Nürnberg](https://www.hukauf.de/leistungen/azure-beratung.html): Erfahrungsschwerpunkt – Cloud-Bewertung, Azure Landing Zone, Migration von VMs, SQL Server, MySQL und Webanwendungen, Modernisierung, Kostenoptimierung, Sicherheit und Betrieb in Microsoft Azure.
 - [Kubernetes-Beratung Nürnberg](https://www.hukauf.de/leistungen/kubernetes-beratung.html): Bewertung, Containerisierung, Azure Kubernetes Service (AKS) oder On-Premises-Cluster, CI/CD und GitOps, Monitoring, Sicherheit und Übergabe an das interne Team.
 - [Softwareentwicklung in C# & Python](https://www.hukauf.de/leistungen/softwareentwicklung.html): Individuelle Anwendungen, Schnittstellen und Systemintegration, Automatisierung, Datenverarbeitung.
 - [Datenanalyse & Reporting](https://www.hukauf.de/leistungen/datenanalyse.html): Daten aus ERP, CRM, Shop und Excel zusammenführen, Kennzahlen definieren, Auswertungen mit SQL und Python, automatisierte Berichte.

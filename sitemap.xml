@@ -57,6 +57,20 @@
     <xhtml:link rel="alternate" hreflang="x-default" href="https://www.hukauf.de/leistungen/infrastruktur.html"/>
   </url>
   <url>
+    <loc>https://www.hukauf.de/leistungen/cloud-beratung.html</loc>
+    <lastmod>2026-12-10</lastmod>
+    <xhtml:link rel="alternate" hreflang="de" href="https://www.hukauf.de/leistungen/cloud-beratung.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.hukauf.de/en/services/cloud-consulting.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.hukauf.de/leistungen/cloud-beratung.html"/>
+  </url>
+  <url>
+    <loc>https://www.hukauf.de/en/services/cloud-consulting.html</loc>
+    <lastmod>2026-12-10</lastmod>
+    <xhtml:link rel="alternate" hreflang="de" href="https://www.hukauf.de/leistungen/cloud-beratung.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.hukauf.de/en/services/cloud-consulting.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.hukauf.de/leistungen/cloud-beratung.html"/>
+  </url>
+  <url>
     <loc>https://www.hukauf.de/leistungen/azure-beratung.html</loc>
     <lastmod>2026-12-10</lastmod>
     <xhtml:link rel="alternate" hreflang="de" href="https://www.hukauf.de/leistungen/azure-beratung.html"/>
