@@ -386,3 +386,14 @@ section.alt { background: var(--bg-alt); }
 .related { margin-top: 40px; }
 .related ul { padding-left: 20px; }
 .related li { margin-bottom: 6px; }
+
+/* FAQ */
+.faq { margin-top: 8px; }
+.faq-item {
+  border-top: 1px solid var(--border);
+  padding: 18px 0 6px;
+}
+.faq-item:last-child { border-bottom: 1px solid var(--border); padding-bottom: 18px; }
+.faq-item h3 { margin: 0 0 6px; font-size: 1.05rem; }
+.faq-item p { margin: 0; color: var(--muted); }
+.content .checklist strong { color: var(--text); }

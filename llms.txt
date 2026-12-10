@@ -9,6 +9,8 @@ Beratung und Umsetzung aus einer Hand: Anforderungen werden gemeinsam mit den Fa
 - [Prozessberatung](https://www.hukauf.de/leistungen/prozessberatung.html): Analyse bestehender Abläufe, Medienbrüche und Engpässe erkennen, Soll-Prozesse und Anforderungen definieren, Digitalisierung dort, wo sie sich lohnt.
 - [Lösungsarchitektur](https://www.hukauf.de/leistungen/loesungsarchitektur.html): Systemlandschaft und Schnittstellen, Technologie- und Produktauswahl, Entscheidungsgrundlagen für die Geschäftsführung.
 - [IT-Infrastruktur – Beratung & Umsetzung](https://www.hukauf.de/leistungen/infrastruktur.html): Cloud (Microsoft Azure) und On-Premises, Container und Kubernetes, Migration bestehender Systeme, Betrieb und Monitoring.
+- [Azure-Beratung Nürnberg](https://www.hukauf.de/leistungen/azure-beratung.html): Cloud-Bewertung, Azure Landing Zone, Migration von VMs, SQL Server, MySQL und Webanwendungen, Modernisierung, Kostenoptimierung, Sicherheit und Betrieb in Microsoft Azure.
+- [Kubernetes-Beratung Nürnberg](https://www.hukauf.de/leistungen/kubernetes-beratung.html): Bewertung, Containerisierung, Azure Kubernetes Service (AKS) oder On-Premises-Cluster, CI/CD und GitOps, Monitoring, Sicherheit und Übergabe an das interne Team.
 - [Softwareentwicklung in C# & Python](https://www.hukauf.de/leistungen/softwareentwicklung.html): Individuelle Anwendungen, Schnittstellen und Systemintegration, Automatisierung, Datenverarbeitung.
 
 ## Kontakt
