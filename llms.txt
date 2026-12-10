@@ -17,7 +17,7 @@ Beratung und Umsetzung aus einer Hand: Anforderungen werden gemeinsam mit den Fa
 
 ## Erfahrung und Qualifikationen
 
-- IT-Praxis seit 2009: Administrator, IT-Spezialist, Projektmanager, Application Manager, heute Lösungsarchitekt in einem international tätigen Prüf-, Zertifizierungs- und Bildungskonzern.
+- IT-Praxis seit 2009: Administrator, IT-Spezialist, Projektmanager, Application Manager, zuletzt Lösungsarchitekt in einem international tätigen Prüf-, Zertifizierungs- und Bildungskonzern.
 - Projektbeispiele: Migration eines Lernmanagement-Systems nach Microsoft Azure, Cloud-Infrastruktur als Ersatz für lokale Schulungsumgebungen, Anbindung von SAP ERP an ein Trainingsmanagement-System, Aufbau eines BI-Systems, Harmonisierung einer IT-Landschaft, internationaler Webshop und Lernportal.
 - Qualifikationen: Certified IT-Business Manager (IHK, DQR-Niveau 6), IT-Spezialist / IT-Administrator (IHK), Ausbildereignung (AEVO).
 - Technologien: Microsoft Azure, Kubernetes (AKS), Windows Server, Linux, C#/.NET, Blazor, Python, Django, SQL Server, PostgreSQL, Oracle, MySQL, GitLab, LeanIX.
