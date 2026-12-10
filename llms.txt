@@ -12,6 +12,14 @@ Beratung und Umsetzung aus einer Hand: Anforderungen werden gemeinsam mit den Fa
 - [Azure-Beratung Nürnberg](https://www.hukauf.de/leistungen/azure-beratung.html): Cloud-Bewertung, Azure Landing Zone, Migration von VMs, SQL Server, MySQL und Webanwendungen, Modernisierung, Kostenoptimierung, Sicherheit und Betrieb in Microsoft Azure.
 - [Kubernetes-Beratung Nürnberg](https://www.hukauf.de/leistungen/kubernetes-beratung.html): Bewertung, Containerisierung, Azure Kubernetes Service (AKS) oder On-Premises-Cluster, CI/CD und GitOps, Monitoring, Sicherheit und Übergabe an das interne Team.
 - [Softwareentwicklung in C# & Python](https://www.hukauf.de/leistungen/softwareentwicklung.html): Individuelle Anwendungen, Schnittstellen und Systemintegration, Automatisierung, Datenverarbeitung.
+- [Datenanalyse & Reporting](https://www.hukauf.de/leistungen/datenanalyse.html): Daten aus ERP, CRM, Shop und Excel zusammenführen, Kennzahlen definieren, Auswertungen mit SQL und Python, automatisierte Berichte.
+
+## Erfahrung und Qualifikationen
+
+- IT-Praxis seit 2009: Administrator, IT-Spezialist, Projektmanager, Application Manager, heute Lösungsarchitekt in einem international tätigen Prüf-, Zertifizierungs- und Bildungskonzern.
+- Projektbeispiele: Migration eines Lernmanagement-Systems nach Microsoft Azure, Cloud-Infrastruktur als Ersatz für lokale Schulungsumgebungen, Anbindung von SAP ERP an ein Trainingsmanagement-System, Aufbau eines BI-Systems, Harmonisierung einer IT-Landschaft, internationaler Webshop und Lernportal.
+- Qualifikationen: Certified IT-Business Manager (IHK, DQR-Niveau 6), IT-Spezialist / IT-Administrator (IHK), Ausbildereignung (AEVO).
+- Technologien: Microsoft Azure, Kubernetes (AKS), Windows Server, Linux, C#/.NET, Blazor, Python, Django, SQL Server, PostgreSQL, Oracle, MySQL, GitLab, LeanIX.
 
 ## Kontakt
 

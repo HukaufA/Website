@@ -4,7 +4,7 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>IT-Beratung &amp; Prozessberatung Nürnberg | Hukauf Consulting</title>
-  <meta name="description" content="Hukauf Consulting: Prozessberatung, Lösungsarchitektur, IT-Infrastruktur und Softwareentwicklung in C# und Python für den Mittelstand in Vorra, Nürnberg, im Nürnberger Land und ganz Mittelfranken.">
+  <meta name="description" content="Hukauf Consulting: Prozessberatung, Lösungsarchitektur, IT-Infrastruktur, Datenanalyse und Softwareentwicklung in C# und Python für den Mittelstand in Vorra, Nürnberg, im Nürnberger Land und ganz Mittelfranken.">
   <link rel="canonical" href="https://www.hukauf.de/">
   <link rel="alternate" hreflang="de" href="https://www.hukauf.de/">
   <link rel="alternate" hreflang="en" href="https://www.hukauf.de/en/">
@@ -30,7 +30,29 @@
     "image": "https://www.hukauf.de/og-image.png",
     "email": "info@hukauf.de",
     "telephone": "+49 9152 9214561",
-    "founder": { "@type": "Person", "name": "Andre Hukauf", "image": "https://www.hukauf.de/img/portrait.jpg" },
+    "founder": {
+      "@type": "Person",
+      "name": "Andre Hukauf",
+      "image": "https://www.hukauf.de/img/portrait.jpg",
+      "jobTitle": "Lösungsarchitekt",
+      "hasCredential": [
+        {
+          "@type": "EducationalOccupationalCredential",
+          "name": "Certified IT-Business Manager (IHK)",
+          "credentialCategory": "certificate"
+        },
+        {
+          "@type": "EducationalOccupationalCredential",
+          "name": "IT-Spezialist / IT-Administrator (IHK)",
+          "credentialCategory": "certificate"
+        },
+        {
+          "@type": "EducationalOccupationalCredential",
+          "name": "Ausbildereignung (AEVO)",
+          "credentialCategory": "certificate"
+        }
+      ]
+    },
     "address": {
       "@type": "PostalAddress",
       "streetAddress": "Am Schlosspark 9",
@@ -40,15 +62,53 @@
       "addressCountry": "DE"
     },
     "areaServed": [
-      { "@type": "City", "name": "Vorra" },
-      { "@type": "City", "name": "Nürnberg" },
-      { "@type": "City", "name": "Hersbruck" },
-      { "@type": "City", "name": "Lauf an der Pegnitz" },
-      { "@type": "AdministrativeArea", "name": "Landkreis Nürnberger Land" },
-      { "@type": "AdministrativeArea", "name": "Mittelfranken" },
-      { "@type": "Country", "name": "Deutschland" }
+      {
+        "@type": "City",
+        "name": "Vorra"
+      },
+      {
+        "@type": "City",
+        "name": "Nürnberg"
+      },
+      {
+        "@type": "City",
+        "name": "Hersbruck"
+      },
+      {
+        "@type": "City",
+        "name": "Lauf an der Pegnitz"
+      },
+      {
+        "@type": "AdministrativeArea",
+        "name": "Landkreis Nürnberger Land"
+      },
+      {
+        "@type": "AdministrativeArea",
+        "name": "Mittelfranken"
+      },
+      {
+        "@type": "Country",
+        "name": "Deutschland"
+      }
     ],
-    "knowsAbout": ["Prozessberatung", "Lösungsarchitektur", "IT-Infrastruktur", "Microsoft Azure", "Kubernetes", "C#", "Python"],
+    "knowsAbout": [
+      "Prozessberatung",
+      "Lösungsarchitektur",
+      "IT-Infrastruktur",
+      "Microsoft Azure",
+      "Kubernetes",
+      "C#",
+      "Python",
+      "Datenanalyse",
+      "Reporting",
+      "SQL Server",
+      "PostgreSQL",
+      "Oracle",
+      ".NET",
+      "Blazor",
+      "Django",
+      "LeanIX"
+    ],
     "description": "Prozessberatung, Lösungsarchitektur, IT-Infrastruktur sowie Softwareentwicklung in C# und Python für mittelständische Unternehmen."
   }
   </script>
@@ -64,8 +124,9 @@
     <a class="logo" href="#main"><img class="logo-mark" src="/favicon.svg" width="40" height="40" alt=""><span class="logo-text">Hukauf<span>Consulting</span></span></a>
     <nav class="nav" aria-label="Hauptnavigation">
       <a href="#leistungen">Leistungen</a>
-      <a href="#vorgehen">Vorgehen</a>
-      <a href="#ueber-mich">Über mich</a>
+      <a class="nav-optional" href="#vorgehen">Vorgehen</a>
+      <a class="nav-optional" href="#ueber-mich">Über mich</a>
+      <a href="#projekte">Projekte</a>
       <a href="#kontakt">Kontakt</a>
       <a class="lang" href="en/" hreflang="en" lang="en" title="English version">EN</a>
     </nav>
@@ -148,6 +209,20 @@
           </ul>
           <a class="more" href="/leistungen/softwareentwicklung.html">Mehr erfahren<span class="visually-hidden">: Softwareentwicklung</span> →</a>
         </div>
+        <div class="card">
+          <div class="icon" aria-hidden="true">
+            <svg aria-hidden="true" focusable="false" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 3v18h18"/><path d="M7 15l4-4 3 3 5-6"/></svg>
+          </div>
+          <h3>Datenanalyse &amp; Reporting</h3>
+          <p>Antworten aus Ihren Daten statt Bauchgefühl.</p>
+          <ul>
+            <li>Daten aus ERP, Shop, CRM und Excel zusammenführen</li>
+            <li>Kennzahlen gemeinsam definieren</li>
+            <li>Auswertungen mit SQL und Python</li>
+            <li>Automatisierte Berichte statt Handarbeit</li>
+          </ul>
+          <a class="more" href="/leistungen/datenanalyse.html">Mehr erfahren<span class="visually-hidden">: Datenanalyse</span> →</a>
+        </div>
       </div>
     </div>
   </section>
@@ -185,6 +260,7 @@
         <h2 class="section-title">Über mich</h2>
         <p>Ich bin Andre Hukauf, Lösungsarchitekt und Entwickler. In meiner Arbeit verbinde ich Prozessverständnis mit technischer Umsetzung: Ich erarbeite Anforderungen gemeinsam mit den Fachabteilungen und baue die Lösung anschließend selbst – ob Infrastruktur, Integration oder individuelle Software.</p>
         <p>Gerade im Mittelstand zählt, dass Lösungen pragmatisch, bezahlbar und langfristig wartbar sind. Deshalb setze ich auf bewährte Technologien, klare Dokumentation und direkte Kommunikation ohne Umwege.</p>
+        <p>Seit 2009 arbeite ich in der IT: zunächst als Administrator, dann als IT-Spezialist, Projektmanager und Application Manager – heute als Lösungsarchitekt in einem international tätigen Konzern. Diesen Weg von der Technik zur Architektur merken Sie meiner Arbeit an: Ich kenne die Ebene der Geschäftsführung ebenso wie die des Serverraums.</p>
         <p>Hukauf Consulting hat seinen Sitz in Vorra im Nürnberger Land. Von hier aus betreue ich Unternehmen in der Region Nürnberg, Hersbruck und Lauf an der Pegnitz sowie in ganz Mittelfranken – vor Ort oder remote.</p>
       </div>
       <div class="facts">
@@ -195,11 +271,59 @@
           <li>Herstellerneutral</li>
           <li>Sitz in Vorra im Nürnberger Land – vor Ort in Nürnberg, Hersbruck, Lauf und ganz Mittelfranken, remote deutschlandweit</li>
         </ul>
+        <h3 class="facts-sub">Qualifikationen</h3>
+        <ul>
+          <li>Über 15 Jahre IT-Praxis (seit 2009)</li>
+          <li>Certified IT-Business Manager (IHK), DQR-Niveau 6</li>
+          <li>IT-Spezialist / IT-Administrator (IHK)</li>
+          <li>Ausbildereignung (AEVO)</li>
+        </ul>
+        <h3 class="facts-sub">Technologien (Auswahl)</h3>
+        <p class="tech">Microsoft Azure, Kubernetes (AKS), Windows Server, Linux · C#/.NET, Blazor, Python, Django, Node.js · SQL Server, PostgreSQL, Oracle, MySQL · GitLab, Azure Key Vault · Jira, Confluence, LeanIX</p>
       </div>
     </div>
   </section>
 
-  <section id="kontakt" class="alt">
+  <section id="projekte" class="alt">
+    <div class="container">
+      <h2 class="section-title">Erfahrung &amp; Projekte</h2>
+      <p class="section-lead">Eine Auswahl von Projekten aus meiner Tätigkeit im Umfeld eines international tätigen Prüf-, Zertifizierungs- und Bildungskonzerns – aus Vertraulichkeitsgründen ohne Namensnennung.</p>
+      <div class="grid projects">
+        <div class="card project">
+          <h3>Lernplattform nach Microsoft Azure migriert</h3>
+          <p>Planung und Durchführung der Überführung eines Lernmanagement-Systems in die Azure-Cloud.</p>
+          <div class="tags"><span class="tag">Azure</span><span class="tag">Migration</span></div>
+        </div>
+        <div class="card project">
+          <h3>Cloud statt lokaler Schulungsräume</h3>
+          <p>Planung und Aufbau einer Cloud-Infrastruktur, die vor Ort installierte Schulungsumgebungen ablöst.</p>
+          <div class="tags"><span class="tag">Cloud</span><span class="tag">Infrastruktur</span></div>
+        </div>
+        <div class="card project">
+          <h3>SAP ERP an Trainingsmanagement angebunden</h3>
+          <p>Lösungsarchitektur für die Integration von SAP ERP mit einem Trainingsmanagement-System.</p>
+          <div class="tags"><span class="tag">Integration</span><span class="tag">Architektur</span></div>
+        </div>
+        <div class="card project">
+          <h3>BI-System und Reporting</h3>
+          <p>Architektonische Begleitung beim Aufbau eines BI-Systems, Neustrukturierung der BI-Landschaft und Anbindung externer Datenquellen.</p>
+          <div class="tags"><span class="tag">Datenanalyse</span><span class="tag">Reporting</span></div>
+        </div>
+        <div class="card project">
+          <h3>Harmonisierung einer IT-Landschaft</h3>
+          <p>Bestandsaufnahme und Zielarchitektur für eine über Jahre gewachsene Systemlandschaft eines Bildungsanbieters.</p>
+          <div class="tags"><span class="tag">Lösungsarchitektur</span><span class="tag">LeanIX</span></div>
+        </div>
+        <div class="card project">
+          <h3>Internationaler Webshop und Lernportal</h3>
+          <p>Architektonische Begleitung beim Aufbau eines globalen Webshops sowie eines Portals für Lernende.</p>
+          <div class="tags"><span class="tag">E-Commerce</span><span class="tag">Portale</span></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="kontakt">
     <div class="container">
       <div class="contact-box">
         <h2 class="section-title">Kontakt</h2>

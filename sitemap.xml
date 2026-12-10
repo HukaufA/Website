@@ -98,4 +98,18 @@
     <xhtml:link rel="alternate" hreflang="en" href="https://www.hukauf.de/en/services/software-development.html"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://www.hukauf.de/leistungen/softwareentwicklung.html"/>
   </url>
+  <url>
+    <loc>https://www.hukauf.de/leistungen/datenanalyse.html</loc>
+    <lastmod>2026-12-10</lastmod>
+    <xhtml:link rel="alternate" hreflang="de" href="https://www.hukauf.de/leistungen/datenanalyse.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.hukauf.de/en/services/data-analysis.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.hukauf.de/leistungen/datenanalyse.html"/>
+  </url>
+  <url>
+    <loc>https://www.hukauf.de/en/services/data-analysis.html</loc>
+    <lastmod>2026-12-10</lastmod>
+    <xhtml:link rel="alternate" hreflang="de" href="https://www.hukauf.de/leistungen/datenanalyse.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.hukauf.de/en/services/data-analysis.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.hukauf.de/leistungen/datenanalyse.html"/>
+  </url>
 </urlset>

@@ -397,3 +397,27 @@ section.alt { background: var(--bg-alt); }
 .faq-item h3 { margin: 0 0 6px; font-size: 1.05rem; }
 .faq-item p { margin: 0; color: var(--muted); }
 .content .checklist strong { color: var(--text); }
+
+/* Qualifikationen und Projekte */
+.facts-sub { margin: 22px 0 8px; font-size: 1.05rem; }
+.facts .tech { margin: 0; color: var(--muted); font-size: 0.95rem; line-height: 1.7; }
+.project h3 { font-size: 1.1rem; }
+.tags { margin-top: auto; padding-top: 12px; display: flex; flex-wrap: wrap; gap: 6px; }
+.tag {
+  font-size: 0.8rem;
+  font-weight: 600;
+  color: var(--accent-dark);
+  background: #e3eef6;
+  border-radius: 999px;
+  padding: 3px 10px;
+}
+.grid.projects { grid-template-columns: repeat(auto-fit, minmax(280px, 1fr)); }
+
+/* Leistungsraster: 3 Spalten auf großen Bildschirmen */
+@media (min-width: 900px) {
+  #leistungen .grid, #services .grid { grid-template-columns: repeat(3, 1fr); }
+}
+/* Kompakte Navigation auf kleinen Bildschirmen */
+@media (max-width: 560px) {
+  .nav a.nav-optional { display: none; }
+}
